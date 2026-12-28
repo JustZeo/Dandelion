@@ -5,6 +5,7 @@
 ### Features
 - Check GitHub Releases for new versions automatically once a day.
 - Download newer installers in the background and verify their SHA-256 digest.
+- Repair a stale Dandelion uninstaller during a verified upgrade.
 - Choose Green or Pink themes with matching artwork and falling effects.
 - Create and manage Minecraft Java servers, with a live console and player controls.
 - Import and export worlds, create backups, restore saves, and manage supported mods and plugins.
