@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.1.2
+
+### Fixes
+- Repair a stale Dandelion uninstaller during a verified upgrade.
+
+### Requirements and limitations
+- Windows x64 and .NET Framework 4.8 or later; a compatible Java runtime and Internet access are required for downloads and update checks.
+- Minecraft EULA acceptance is required to host. Minecraft server JARs and Java are not bundled.
+- This preview is unsigned; Windows may show a warning.
+
 ## v0.1.1
 
 ### Features
