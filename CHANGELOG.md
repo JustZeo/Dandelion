@@ -1,5 +1,26 @@
 # Changelog
 
+## v0.1.1
+
+### Features
+- Check GitHub Releases for new versions automatically once a day.
+- Download newer installers in the background and verify their SHA-256 digest.
+- Choose Green or Pink themes with matching artwork and falling effects.
+- Create and manage Minecraft Java servers, with a live console and player controls.
+- Import and export worlds, create backups, restore saves, and manage supported mods and plugins.
+
+### Requirements
+- Windows x64 and .NET Framework 4.8 or later.
+- A compatible Java runtime and Internet access for downloads and update checks.
+- Minecraft EULA acceptance is required to host.
+
+### Known limitations
+- Updates download automatically. Close Dandelion and run the downloaded installer to install them.
+- Network performance and availability depend on the connection and relay used.
+- This preview is unsigned. Windows may show a warning when you open it.
+- Minecraft server JARs and Java are not bundled.
+
+
 ## v0.1.0
 
 ### Features

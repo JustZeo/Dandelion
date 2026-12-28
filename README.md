@@ -14,7 +14,7 @@ Get the Windows x64 installer or portable package from [Releases](https://github
 2. Select **Create Server**, choose a Minecraft Java release and accept the Minecraft EULA.
 3. Start the server from **My Servers**. A compatible Java runtime is required and can be downloaded from Settings.
 
-Dandelion includes world import and export, backups, a console, resource limits and server access keys. Minecraft, Java and server JARs are not included.
+Dandelion includes world import and export, backups, a console, resource limits, server access keys and automatic GitHub update checks. Minecraft, Java and server JARs are not included.
 
 ![Create Server](screenshots/create-server.png)
 
