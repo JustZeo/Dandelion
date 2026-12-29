@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.1.6
+
+- Preserve custom server settings and make scheduled backups flush running worlds before copying.
+- Add bounded crash recovery, verified Java updates while servers are idle, and less repeated work for unchanged backups.
+- Add separate CPU-core allocation, Balanced defaults for new setups and optional checked crash restart.
+- Add checkpointed Minecraft upgrades with downgrade protection and prior-version restore.
+- Keep the PC awake while a server runs and copy verified checkpoints to another drive.
+- Add official Paper and Fabric provisioning, plus a public Releases update notice with no automatic installer.
+- Add a Windows build and test workflow and improve reliability across WPF and Rust components.
+
+Windows x64 and .NET Framework 4.8 or later are required. This release is unsigned.
+Minecraft and Java are not bundled. Remove managed mods and plugins before changing a server's Minecraft version.
+
 ## v0.1.5
 
 - Automatically detect and install compatible Java runtimes.
