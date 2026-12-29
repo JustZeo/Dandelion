@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.1.4
+
+- Refresh the interface with smooth icons and a new dandelion logo.
+- Add landscape artwork, clean typography and smooth falling effects in both themes.
+- Update installer branding to match the desktop app.
+
+Windows x64 and .NET Framework 4.8 or later are required. This release is unsigned.
+Minecraft server JARs and Java are not bundled.
+
 ## v0.1.2
 
 ### Fixes

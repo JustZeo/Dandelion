@@ -24,4 +24,4 @@ Dandelion includes world import and export, backups, a console, resource limits,
 
 [Report a bug](https://github.com/JustZeo/Dandelion/issues) · [Release notes](CHANGELOG.md)
 
-Dandelion is an independent project and is not affiliated with Mojang or Microsoft. The Press Start 2P font is distributed under the SIL Open Font License. License notices accompany the release package.
+Dandelion is an independent project and is not affiliated with Mojang or Microsoft. Third-party notices accompany the release package.
