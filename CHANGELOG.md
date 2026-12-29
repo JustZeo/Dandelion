@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.2.0
+
+- Add Supabase account authentication, email verification, password recovery, protected sessions, device registration and owner-approved pairing.
+- Add account synchronization for server metadata and selected desktop preferences. Worlds, server files, keys and backups remain local.
+- Add local Supabase Auth and Mailpit templates for free OTP, password-recovery and email-change testing.
+- Keep hosted email verification enabled with Supabase's built-in email service.
+
+Windows x64 and .NET Framework 4.8 or later are required. This release is unsigned.
+Minecraft and Java are not bundled. Minecraft EULA acceptance is required to host.
+
 ## v0.1.7
 
 - Make running backups safer by preventing console commands from interleaving with save and copy operations.
