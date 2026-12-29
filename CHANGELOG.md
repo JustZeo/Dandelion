@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.1.7
+
+- Make running backups safer by preventing console commands from interleaving with save and copy operations.
+- Show scheduled backup progress and status on the server dashboard.
+- Audit server management features and document current support and gaps.
+
+Windows x64 and .NET Framework 4.8 or later are required. This release is unsigned.
+Minecraft and Java are not bundled. Minecraft EULA acceptance is required to host.
+
 ## v0.1.6
 
 - Preserve custom server settings and make scheduled backups flush running worlds before copying.
