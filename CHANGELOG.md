@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.1.5
+
+- Automatically detect and install compatible Java runtimes.
+- Add a shared Server JARs library with automatic downloads and manual imports.
+- Provision Vanilla, Paper, Fabric, Forge and NeoForge software and dependencies.
+- Cache compatible mods and plugins, review dependencies, and show download progress and retry options.
+- Clean unused managed downloads while preserving referenced and user-supplied files.
+
+Windows x64 and .NET Framework 4.8 or later are required. This release is unsigned.
+Minecraft server JARs and Java are not bundled.
+
 ## v0.1.4
 
 - Refresh the interface with smooth icons and a new dandelion logo.

@@ -12,9 +12,9 @@ Get the Windows x64 installer or portable package from [Releases](https://github
 
 1. Install or run Dandelion on Windows x64 with .NET Framework 4.8 or later.
 2. Select **Create Server**, choose a Minecraft Java release and accept the Minecraft EULA.
-3. Start the server from **My Servers**. A compatible Java runtime is required and can be downloaded from Settings.
+3. Start the server from **My Servers**. Dandelion detects Java and installs a compatible Temurin runtime when needed.
 
-Dandelion includes world import and export, backups, a console, resource limits, server access keys and automatic GitHub update checks. Minecraft, Java and server JARs are not included.
+Dandelion includes world import and export, backups, a console, resource limits, server access keys and automatic GitHub update checks. The Server JARs library supports automatic downloads and manual imports. Minecraft, Java and server JARs are not included.
 
 ![Create Server](screenshots/create-server.png)
 
