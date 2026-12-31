@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.2.3
+
+- Pass verified Fabric libraries directly to the Java class path to address loader startup failures.
+- Keep existing server data and automatic update behavior unchanged.
+
+Windows x64 and .NET Framework 4.8 or later are required. This release is unsigned.
+Live Fabric gameplay still needs an EULA-approved test.
+
 ## v0.2.0
 
 - Add Supabase account authentication, email verification, password recovery, protected sessions, device registration and owner-approved pairing.
