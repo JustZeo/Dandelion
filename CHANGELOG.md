@@ -1,5 +1,22 @@
 # Changelog
 
+## Hearts v0.2.4
+
+Hearts is the new name for Dandelion. The Windows app keeps existing data paths and update settings.
+
+- Manage servers, players, backups and settings from four main tabs.
+- Pair an Android phone with Windows, join by server key or host a Vanilla world on a supported phone.
+- Download the matching Java runtime on demand or let Hearts install it when you start a phone server. Starting Minecraft requires EULA acceptance.
+- Change Online Mode for a stopped phone server. A Windows host requires a master key and owner approval. Disabling Online Mode allows username impersonation.
+
+### Downloads
+
+- **Windows x64** requires .NET Framework 4.8 or later. Use `Setup.exe` to install or the Windows ZIP for portable use. `Dandelion-Setup.exe` is the same installer under the name used by existing clients. The Windows builds are unsigned.
+- **Android 0.1.4 preview** is a debug-signed APK for testing. Requires Android 8 or newer on ARM64 or x86-64. Local hosting requires 4 KB memory pages. Back up your worlds before changing installations.
+- Check downloads against `SHA256SUMS.txt`. Java and Minecraft server software are downloaded separately.
+
+Windows automated tests, simulated Android checks with cached Java packages, and local network loopback tests passed. Live downloads and physical Android hosting have not been verified for this build.
+
 ## v0.2.3
 
 - Pass verified Fabric libraries directly to the Java class path to address loader startup failures.
